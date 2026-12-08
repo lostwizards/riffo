@@ -1,0 +1,6 @@
+target/
+.DS_Store
+# Rendered sound comparisons (regenerate with the render_wav example)
+sound-check/
+# Real tabs used for local tests only (not ours to publish)
+crates/riffo-formats/tests/local/
