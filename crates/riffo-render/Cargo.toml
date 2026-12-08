@@ -9,4 +9,4 @@ description = "Riffo tab layout and drawing."
 
 [dependencies]
 riffo-core = { workspace = true }
-egui = "0.37"
+egui = "0.38"

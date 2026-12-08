@@ -13,7 +13,7 @@ riffo-formats = { workspace = true }
 riffo-audio = { workspace = true }
 riffo-render = { workspace = true }
 eframe = "0.37"
-egui = "0.37"
+egui = "0.38"
 rfd = "0.18"
 open = "5"
 directories = "6"
