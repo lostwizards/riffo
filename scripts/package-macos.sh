@@ -14,7 +14,8 @@ app="dist/riff.o.app"
 
 rustup target add aarch64-apple-darwin x86_64-apple-darwin >/dev/null
 # Keep local paths (your home folder) out of the binary.
-export RUSTFLAGS="--remap-path-prefix=$HOME=~ --remap-path-prefix=$PWD=."
+# (Encoded form: one flag per \x1f-separated field, so paths may contain spaces.)
+export CARGO_ENCODED_RUSTFLAGS="--remap-path-prefix=$HOME=~"$'\x1f'"--remap-path-prefix=$PWD=."
 export MACOSX_DEPLOYMENT_TARGET=11.0
 for t in aarch64-apple-darwin x86_64-apple-darwin; do
   cargo build --release -p riffo --target "$t"
