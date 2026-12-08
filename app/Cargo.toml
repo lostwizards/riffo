@@ -12,7 +12,7 @@ riffo-core = { workspace = true }
 riffo-formats = { workspace = true }
 riffo-audio = { workspace = true }
 riffo-render = { workspace = true }
-eframe = "0.37"
+eframe = "0.38"
 egui = "0.37"
 rfd = "0.18"
 open = "5"
