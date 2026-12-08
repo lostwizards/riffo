@@ -1,0 +1,19 @@
+[package]
+name = "riffo-formats"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+description = "Riffo importers: Guitar Pro 3-8 files, links and plain-text tabs."
+
+[dependencies]
+riffo-core = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+roxmltree = "0.21"
+zip = { version = "9", default-features = false, features = ["deflate"] }
+flate2 = "1"
+reqwest = { version = "0.13", default-features = false, features = ["blocking", "rustls", "gzip"] }
+html-escape = "0.2"
+lopdf = { version = "0.48", default-features = false }

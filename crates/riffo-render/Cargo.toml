@@ -1,0 +1,12 @@
+[package]
+name = "riffo-render"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+description = "Riffo tab layout and drawing."
+
+[dependencies]
+riffo-core = { workspace = true }
+egui = "0.37"

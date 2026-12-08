@@ -1,0 +1,21 @@
+[package]
+name = "riffo"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+description = "Riffo: learn songs on guitar, bass and ukulele."
+
+[dependencies]
+riffo-core = { workspace = true }
+riffo-formats = { workspace = true }
+riffo-audio = { workspace = true }
+riffo-render = { workspace = true }
+eframe = "0.37"
+egui = "0.37"
+rfd = "0.18"
+open = "5"
+directories = "6"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
