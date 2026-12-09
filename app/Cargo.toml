@@ -19,3 +19,7 @@ open = "5"
 directories = "6"
 chrono = { version = "0.4", default-features = false, features = ["clock"] }
 image = { version = "0.25", default-features = false, features = ["png"] }
+
+[build-dependencies]
+# Embeds the icon and version info in riffo.exe (no-op on other targets).
+winresource = "0.1"
